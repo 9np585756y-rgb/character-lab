@@ -93,7 +93,7 @@ let v23Priority=[];
 function v23Normalize(a){return Array.isArray(a)?[...new Set(a.filter(x=>typeof x==='string'&&V23_GROUPS.some(g=>g[0]===x)))].slice(0,3):[]}
 function v23Rank(k,p){const i=p.findIndex(id=>V23_GROUPS.find(g=>g[0]===id)?.[3].includes(k));return i<0?99:i}
 function v23Label(id){return V23_GROUPS.find(g=>g[0]===id)?.[1]||''}
-function v23Order(join,prefix,pairs,tail,priority){const ranked=pairs.filter(([k,t])=>t&&v23Rank(k,priority)<99).sort((a,b)=>v23Rank(a[0],priority)-v23Rank(b[0],priority));return join([...prefix,...ranked.map(x=>x[1]),...pairs.map(x=>x[1]),...tail])}
+function v23Order(join,prefix,pairs,tail,priority,extras=[]){const ranked=[...pairs,...extras].filter(([k,t])=>t&&v23Rank(k,priority)<99).sort((a,b)=>v23Rank(a[0],priority)-v23Rank(b[0],priority));return join([...prefix,...ranked.map(x=>x[1]),...pairs.map(x=>x[1]),...tail])}
 
 let values={},locked={},creationMode='manual';window.__variationMulti=[];const inputs={},lockButtons={},rollButtons={},cards={};
 function random(options,current){const pool=options.filter(x=>x!==current);return pool[Math.floor(Math.random()*pool.length)]||options[0]}
@@ -254,7 +254,7 @@ function v20Engine(c){
  for(const [k,t] of optional){if(!t)continue;if(changedOutfit&&['silhouette','palette','motif','material','pattern'].includes(k)){omit(k,'差分衣装を優先');skipped.add(k);continue}if(selected.length>=budget){omit(k,'情報量を抑制');skipped.add(k);continue}
   const adjusted=k==='palette'?('outfit colors: '+t.replace(/,\s*/g,' and ')):k==='motif'?t.replace(/,\s*/g,' and ')+' motif on outfit':t;selected.push([k,adjusted])}
  const core=[g==='女性'?'1girl, solo':g==='男性'?'1boy, solo':'solo, one character',n===null?'adult character':`${n} years old, ${child?'child character, age-appropriate proportions':minor?'teenage character, age-appropriate proportions':'adult character'}`,race,look,tag('haircolor'),hair,eyes,tag('eyecolor'),clothes,acc];
- const common=join([...core,...selected.map(a=>a[1])]);const prefix=core.slice(0,2),commonPairs=[...['race','look','haircolor','hair','eyes','eyecolor','clothes','accessory'].map((k,i)=>[k,core[i+2]]),...selected];const compose=(tail,extras=[])=>priority.length?v23Order(join,prefix,[...commonPairs,...extras],tail,priority):join([common,...tail]);const expPair=['expression',expression==='natural expression'?'':expression];
+ const common=join([...core,...selected.map(a=>a[1])]);const prefix=core.slice(0,2),commonPairs=[...['race','look','haircolor','hair','eyes','eyecolor','clothes','accessory'].map((k,i)=>[k,core[i+2]]),...selected];const compose=(tail,extras=[])=>priority.length?v23Order(join,prefix,commonPairs,tail,priority,extras):join([common,...tail]);const expPair=['expression',expression==='natural expression'?'':expression];
  const visualKeys=['personality','background','race','look','haircolor','hair','bangs','texture','eyes','eyecolor','pupil','clothes','silhouette','material','pattern','motif','accessory','detail','nonhuman','expression','palette','camera','effects','world','power','weapon','weaponshape','weaponfinish','activation'];
  const story=fields.filter(f=>!visualKeys.includes(f.key)&&specified(f.key)).map(f=>f.label);
  const styleTag=({vivid:'anime style, vivid colors, crisp lineart, cel shading',key:'anime game key visual, bold silhouette, rich colors',soft:'anime style, delicate lineart, soft cel shading, pastel accents',dark:'dark fantasy anime style, rich deep colors, crisp lineart'})[style]||'anime style, crisp lineart';
