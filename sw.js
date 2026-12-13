@@ -1,0 +1,9 @@
+/* CHARACTER LAB V18 */
+const CACHE='character-lab-shell-v18',ROOT=new URL('./',self.location.href),INDEX=new URL('index.html',ROOT).href;
+const ASSETS=['manifest.webmanifest','icons/icon-180.png','icons/icon-192.png','icons/icon-512.png','icons/icon.svg'].map(x=>new URL(x,ROOT).href);
+self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll([INDEX,...ASSETS].map(url=>new Request(url,{cache:'reload'})))})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const name of await caches.keys())if(name.startsWith('character-lab-shell-')&&name!==CACHE)await caches.delete(name);await self.clients.claim()})()));
+self.addEventListener('message',event=>{if(event.data?.type==='SKIP_WAITING')self.skipWaiting()});
+self.addEventListener('fetch',event=>{const request=event.request,url=new URL(request.url);if(request.method!=='GET'||url.origin!==ROOT.origin||!url.pathname.startsWith(ROOT.pathname))return;
+if(request.mode==='navigate'&&(url.pathname===ROOT.pathname||url.pathname===new URL(INDEX).pathname)){event.respondWith((async()=>{const cache=await caches.open(CACHE);try{const response=await fetch(request,{cache:'no-cache'});if(response.ok){if((response.headers.get('content-type')||'').includes('text/html'))await cache.put(INDEX,response.clone());return response}return await cache.match(INDEX)||response}catch(e){return await cache.match(INDEX)||new Response('CHARACTER LAB: 初回はオンラインで開いてください。',{status:503,headers:{'Content-Type':'text/plain;charset=utf-8'}})}})());return}
+if(ASSETS.includes(url.href))event.respondWith((async()=>{const cache=await caches.open(CACHE),cached=await cache.match(request);if(cached)return cached;const response=await fetch(request);if(response.ok)await cache.put(request,response.clone());return response})())});

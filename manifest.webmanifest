@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "CHARACTER LAB",
+  "short_name": "CHARACTER LAB",
+  "description": "キャラクター設定・イラストプロンプト・衣装素材の制作ワークスペース",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5fa",
+  "theme_color": "#6653bf",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
