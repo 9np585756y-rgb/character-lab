@@ -1,6 +1,6 @@
-/* CHARACTER LAB V43 */
-const CACHE='character-lab-shell-v43-r1',ROOT=new URL('./',self.location.href),INDEX=new URL('index.html',ROOT).href;
-const ASSETS=['manifest.webmanifest','icons/character-180.png','icons/character-192.png','icons/character-512.png','icons/icon.svg'].map(x=>new URL(x,ROOT).href);
+/* CHARACTER LAB V44 */
+const CACHE='character-lab-shell-v44-r1',ROOT=new URL('./',self.location.href),INDEX=new URL('index.html',ROOT).href;
+const ASSETS=['reference-data.js','manifest.webmanifest','icons/character-180.png','icons/character-192.png','icons/character-512.png','icons/icon.svg'].map(x=>new URL(x,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll([INDEX,...ASSETS].map(url=>new Request(url,{cache:'reload'})))})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const name of await caches.keys())if(name.startsWith('character-lab-shell-')&&name!==CACHE)await caches.delete(name);await self.clients.claim()})()));
 self.addEventListener('message',event=>{if(event.data?.type==='SKIP_WAITING')self.skipWaiting()});
