@@ -1,4 +1,4 @@
-/* CHARACTER LAB reference catalog v2. Editorial design approximations; official links are title-level references, not individual verification. Age groups are design presets. */
+/* CHARACTER LAB reference catalog v2. Creative approximations, not official verbatim profiles. Age groups are design presets. */
 window.CHARACTER_LAB_REFERENCES=[
   {
     "id": "clorinde",
@@ -439,14 +439,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "茶色の長髪",
-        "long brown hair"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ロングストレート",
       "eyecolor": [
         "金茶",
         "amber eyes"
@@ -467,18 +461,15 @@ window.CHARACTER_LAB_REFERENCES=[
         "炎元素",
         "fire magic"
       ],
-      "weapon": [
-        "弓",
-        "bow"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "weapon": "弓",
+      "race": "人間",
       "accessory": [
         "赤い兎耳リボン",
         "red bunny-ear ribbon"
-      ]
+      ],
+      "haircolor": "茶",
+      "speech": "元気な短文",
+      "combatstyle": "遠距離からの支援"
     }
   },
   {
@@ -491,10 +482,7 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
+      "world": "王道ファンタジー",
       "hair": [
         "栗色のウェーブ髪",
         "wavy chestnut hair"
@@ -511,26 +499,20 @@ window.CHARACTER_LAB_REFERENCES=[
         "余裕のある知性派",
         "relaxed intellectual"
       ],
-      "role": [
-        "司書",
-        "librarian"
-      ],
+      "role": "司書",
       "power": [
         "雷元素",
         "lightning magic"
       ],
-      "weapon": [
-        "魔導書",
-        "spellbook"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "weapon": "魔導書",
+      "race": "人間",
       "accessory": [
         "紫の魔女帽",
         "purple witch hat"
-      ]
+      ],
+      "haircolor": "栗色",
+      "speech": "柔らかいお姉さん口調",
+      "combatstyle": "精密な操作"
     }
   },
   {
@@ -543,14 +525,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "金髪ポニーテール",
-        "blonde ponytail"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ポニーテール",
       "eyecolor": [
         "青灰",
         "blue gray eyes"
@@ -571,14 +547,11 @@ window.CHARACTER_LAB_REFERENCES=[
         "風元素",
         "wind magic"
       ],
-      "weapon": [
-        "片手剣",
-        "sword"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "weapon": "片手剣",
+      "race": "人間",
+      "haircolor": "金",
+      "speech": "淡々とした敬語",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -591,14 +564,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "赤髪ローポニーテール",
-        "red low ponytail"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ローポニー",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -623,10 +590,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "大剣",
         "greatsword"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "深紅",
+      "speech": "無駄なく端的",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -639,14 +606,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "紺の片側長髪",
-        "navy asymmetrical hair"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "片側だけ長いショート",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -667,18 +628,15 @@ window.CHARACTER_LAB_REFERENCES=[
         "氷元素",
         "ice magic"
       ],
-      "weapon": [
-        "片手剣",
-        "sword"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "weapon": "片手剣",
+      "race": "人間",
       "accessory": [
         "片目の眼帯",
         "eyepatch"
-      ]
+      ],
+      "haircolor": "ダークネイビー",
+      "speech": "冗談を交えた丁寧語",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -691,18 +649,12 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
+      "world": "王道ファンタジー",
       "hair": [
         "茶黒の長いまとめ髪",
         "dark brown tied hair"
       ],
-      "eyecolor": [
-        "琥珀",
-        "amber eyes"
-      ],
+      "eyecolor": "琥珀",
       "clothes": [
         "金縁の茶色ロングコート",
         "brown long coat, gold trim"
@@ -726,7 +678,10 @@ window.CHARACTER_LAB_REFERENCES=[
       "race": [
         "神格存在",
         "deity"
-      ]
+      ],
+      "haircolor": "茶",
+      "speech": "落ち着いた説明口調",
+      "combatstyle": "結界で防護"
     }
   },
   {
@@ -734,23 +689,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "雷電将軍",
     "series": "原神",
     "kind": "game",
-    "aliases": "raiden",
+    "aliases": "Raiden Shogun",
     "source": "https://genshin.hoyoverse.com/ja/game",
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "紫の長い三つ編み",
-        "long purple braid"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "三つ編み",
+      "eyecolor": "紫",
       "clothes": [
         "紫の和装戦闘服",
         "purple Japanese-inspired battle outfit"
@@ -774,7 +720,9 @@ window.CHARACTER_LAB_REFERENCES=[
       "race": [
         "神格存在",
         "deity"
-      ]
+      ],
+      "haircolor": "紫",
+      "combatstyle": "近接と魔法の併用"
     }
   },
   {
@@ -782,23 +730,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "八重神子",
     "series": "原神",
     "kind": "game",
-    "aliases": "yae",
+    "aliases": "Yae Miko",
     "source": "https://genshin.hoyoverse.com/ja/game",
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "桃色の長髪",
-        "long pink hair"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ロングストレート",
+      "eyecolor": "紫",
       "clothes": [
         "白赤の巫女装束",
         "white red shrine maiden outfit"
@@ -823,10 +762,12 @@ window.CHARACTER_LAB_REFERENCES=[
         "狐の妖怪",
         "fox spirit"
       ],
-      "accessory": [
+      "haircolor": "ピンク",
+      "nonhuman": [
         "狐耳",
         "fox ears"
-      ]
+      ],
+      "combatstyle": "召喚した使い魔と協力"
     }
   },
   {
@@ -839,14 +780,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "子ども（6〜12歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "白緑のサイドポニー",
-        "white hair, green tips, side ponytail"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "サイドテール",
       "eyecolor": [
         "緑",
         "green eyes"
@@ -882,7 +817,16 @@ window.CHARACTER_LAB_REFERENCES=[
       "detail": [
         "長い尖り耳",
         "pointed ears"
-      ]
+      ],
+      "haircolor": [
+        "白×緑毛先",
+        "white hair with green tips"
+      ],
+      "nonhuman": [
+        "長いエルフ耳",
+        "long pointed elf ears"
+      ],
+      "combatstyle": "精密な操作"
     }
   },
   {
@@ -892,13 +836,10 @@ window.CHARACTER_LAB_REFERENCES=[
     "kind": "game",
     "aliases": "furina",
     "source": "https://genshin.hoyoverse.com/ja/game",
-    "age": "高校生相当（16〜18歳）",
+    "age": "18歳以下（設定に合わせる）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
+      "world": "王道ファンタジー",
       "hair": [
         "白青のウェーブ髪",
         "white hair, blue streaks, wavy hair"
@@ -923,18 +864,19 @@ window.CHARACTER_LAB_REFERENCES=[
         "水元素の召喚",
         "water magic, summoned companions"
       ],
-      "weapon": [
-        "片手剣",
-        "sword"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "weapon": "片手剣",
+      "race": "人間",
       "accessory": [
         "小さなシルクハット",
         "small top hat"
-      ]
+      ],
+      "haircolor": [
+        "白×青メッシュ",
+        "white hair with blue streaks"
+      ],
+      "speech": "芝居がかった口調",
+      "combatstyle": "召喚した使い魔と協力",
+      "eyes": "異色瞳"
     }
   },
   {
@@ -947,18 +889,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "白髪と青いメッシュ",
-        "long white hair, blue streaks"
-      ],
-      "eyecolor": [
-        "青紫",
-        "blue violet eyes"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ロングストレート",
+      "eyecolor": "青紫",
       "clothes": [
         "青銀の司法官礼服",
         "blue silver judicial robes"
@@ -979,10 +912,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "魔導具",
         "magical focus"
       ],
-      "race": [
-        "龍の化身",
-        "dragon in human form"
-      ]
+      "race": "龍の化身",
+      "haircolor": [
+        "白×青メッシュ",
+        "white hair with blue streaks"
+      ],
+      "speech": "落ち着いた説明口調",
+      "combatstyle": "精密な操作"
     }
   },
   {
@@ -990,19 +926,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "三月なのか",
     "series": "崩壊：スターレイル",
     "kind": "game",
-    "aliases": "march7",
+    "aliases": "March 7th",
     "source": "https://hsr.hoyoverse.com/ja-jp/",
-    "age": "高校生相当（16〜18歳）",
+    "age": "18歳以下（設定に合わせる）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "淡桃のボブ",
-        "short pink hair"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ショート",
       "eyecolor": [
         "青桃",
         "blue pink eyes"
@@ -1023,18 +953,15 @@ window.CHARACTER_LAB_REFERENCES=[
         "氷の結晶と盾",
         "ice crystals, protective shield"
       ],
-      "weapon": [
-        "弓",
-        "bow"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "weapon": "弓",
+      "race": "人間",
       "accessory": [
         "カメラ",
         "camera"
-      ]
+      ],
+      "haircolor": "ピンク",
+      "speech": "元気な短文",
+      "combatstyle": "仲間の支援"
     }
   },
   {
@@ -1042,23 +969,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "丹恒",
     "series": "崩壊：スターレイル",
     "kind": "game",
-    "aliases": "danheng",
+    "aliases": "Dan Heng",
     "source": "https://hsr.hoyoverse.com/ja-jp/",
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "黒い短髪",
-        "short black hair"
-      ],
-      "eyecolor": [
-        "青緑",
-        "teal eyes"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ショート",
+      "eyecolor": "青緑",
       "clothes": [
         "白緑の長上着",
         "white teal long jacket"
@@ -1079,10 +997,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "長柄槍",
         "polearm"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "黒",
+      "speech": "無駄なく端的"
     }
   },
   {
@@ -1095,18 +1012,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "赤いウェーブロング",
-        "long wavy red hair"
-      ],
-      "eyecolor": [
-        "金",
-        "golden eyes"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ウェーブロング",
+      "eyecolor": "金",
       "clothes": [
         "白いドレスと黒い上着",
         "white dress, black jacket"
@@ -1127,10 +1035,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "機械ケース",
         "mechanical case"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "深紅",
+      "speech": "柔らかいお姉さん口調",
+      "combatstyle": "仲間の支援"
     }
   },
   {
@@ -1143,14 +1051,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "茶色の短髪",
-        "short brown hair"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ショート",
       "eyecolor": [
         "茶",
         "brown eyes"
@@ -1167,18 +1069,12 @@ window.CHARACTER_LAB_REFERENCES=[
         "列車の旅人",
         "space train traveler"
       ],
-      "power": [
-        "重力操作",
-        "gravity manipulation"
-      ],
+      "power": "重力操作",
       "weapon": [
         "杖",
         "cane"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "眼鏡",
         "glasses"
@@ -1186,7 +1082,10 @@ window.CHARACTER_LAB_REFERENCES=[
       "detail": [
         "重力の歪み",
         "gravitational distortion"
-      ]
+      ],
+      "haircolor": "茶",
+      "speech": "落ち着いた説明口調",
+      "combatstyle": "精密な操作"
     }
   },
   {
@@ -1194,19 +1093,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "銀狼",
     "series": "崩壊：スターレイル",
     "kind": "game",
-    "aliases": "silverwolf",
+    "aliases": "Silver Wolf",
     "source": "https://hsr.hoyoverse.com/ja-jp/",
-    "age": "高校生相当（16〜18歳）",
+    "age": "18歳以下（設定に合わせる）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "銀灰の高いポニー",
-        "silver gray high ponytail"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ハイポニー",
       "eyecolor": [
         "灰紫",
         "gray violet eyes"
@@ -1219,10 +1112,7 @@ window.CHARACTER_LAB_REFERENCES=[
         "ゲーム好きな天才",
         "competitive gamer"
       ],
-      "role": [
-        "ハッカー",
-        "hacker"
-      ],
+      "role": "ハッカー",
       "power": [
         "現実のデータ改変",
         "reality data manipulation"
@@ -1231,14 +1121,14 @@ window.CHARACTER_LAB_REFERENCES=[
         "仮想端末",
         "holographic terminal"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "頭のゴーグル",
         "goggles on head"
-      ]
+      ],
+      "haircolor": "銀白",
+      "speech": "ゲーム用語を混ぜる",
+      "combatstyle": "精密な操作"
     }
   },
   {
@@ -1251,14 +1141,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "黒青の長髪",
-        "long dark blue hair"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ロングストレート",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -1283,10 +1167,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "大剣",
         "greatsword"
       ],
-      "race": [
-        "不死者",
-        "immortal"
-      ]
+      "race": "不死者",
+      "haircolor": "ブルーブラック",
+      "speech": "無駄なく端的",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -1294,23 +1178,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "景元",
     "series": "崩壊：スターレイル",
     "kind": "game",
-    "aliases": "jingyuan",
+    "aliases": "Jing Yuan",
     "source": "https://hsr.hoyoverse.com/ja-jp/",
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "白い長髪ポニー",
-        "long white ponytail"
-      ],
-      "eyecolor": [
-        "金",
-        "golden eyes"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ポニーテール",
+      "eyecolor": "金",
       "clothes": [
         "白金の将軍装束",
         "white gold general uniform"
@@ -1331,10 +1206,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "長柄武器",
         "glaive"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "銀白",
+      "combatstyle": "召喚した使い魔と協力"
     }
   },
   {
@@ -1347,18 +1221,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "紫黒のロング",
-        "long dark purple hair"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ロングストレート",
+      "eyecolor": "紫",
       "clothes": [
         "黒白紫の旅装",
         "black white purple traveler outfit"
@@ -1375,14 +1240,11 @@ window.CHARACTER_LAB_REFERENCES=[
         "虚無と雷",
         "void energy, lightning"
       ],
-      "weapon": [
-        "刀",
-        "katana"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "weapon": "刀",
+      "race": "人間",
+      "haircolor": "紫",
+      "speech": "無駄なく端的",
+      "combatstyle": "近接と魔法の併用"
     }
   },
   {
@@ -1392,17 +1254,11 @@ window.CHARACTER_LAB_REFERENCES=[
     "kind": "game",
     "aliases": "firefly",
     "source": "https://hsr.hoyoverse.com/ja-jp/",
-    "age": "高校生相当（16〜18歳）",
+    "age": "18歳以下（設定に合わせる）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "銀白の長髪",
-        "long silver hair, teal tips"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ロングストレート",
       "eyecolor": [
         "青桃",
         "blue pink eyes"
@@ -1427,10 +1283,12 @@ window.CHARACTER_LAB_REFERENCES=[
         "機動装甲",
         "powered armor"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": [
+        "銀×青緑毛先",
+        "silver hair with teal tips"
+      ],
+      "speech": "丁寧で控えめ"
     }
   },
   {
@@ -1443,18 +1301,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "宇宙開拓",
-        "space exploration"
-      ],
-      "hair": [
-        "金髪の短いウェーブ",
-        "short wavy blonde hair"
-      ],
-      "eyecolor": [
-        "青紫",
-        "blue violet eyes"
-      ],
+      "world": "宇宙開拓",
+      "hair": "ふんわりショート",
+      "eyecolor": "青紫",
       "clothes": [
         "緑黒の豪華なスーツ",
         "green black ornate suit"
@@ -1475,14 +1324,14 @@ window.CHARACTER_LAB_REFERENCES=[
         "宝石とチップ",
         "gemstones, casino chips"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "色付き眼鏡",
         "tinted glasses"
-      ]
+      ],
+      "haircolor": "金",
+      "speech": "冗談を交えた丁寧語",
+      "combatstyle": "結界で防護"
     }
   },
   {
@@ -1490,19 +1339,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "アンビー・デマラ",
     "series": "ゼンレスゾーンゼロ",
     "kind": "game",
-    "aliases": "anby",
+    "aliases": "Anby Demara",
     "source": "https://zenless.hoyoverse.com/ja-jp/main?catchSpider=1&page=news",
-    "age": "高校生相当（16〜18歳）",
+    "age": "18歳以下（設定に合わせる）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異種族都市",
-        "urban fantasy"
-      ],
-      "hair": [
-        "白いショートボブ",
-        "short white bob"
-      ],
+      "world": "異種族都市",
+      "hair": "ボブ",
       "eyecolor": [
         "緑",
         "green eyes"
@@ -1527,14 +1370,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "電気剣",
         "electric sword"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "ヘッドホン",
         "headphones"
-      ]
+      ],
+      "haircolor": "スノーホワイト",
+      "speech": "無駄なく端的"
     }
   },
   {
@@ -1542,19 +1384,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "ニコ・デマラ",
     "series": "ゼンレスゾーンゼロ",
     "kind": "game",
-    "aliases": "nicole",
+    "aliases": "Nicole Demara",
     "source": "https://zenless.hoyoverse.com/ja-jp/main?catchSpider=1&page=news",
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異種族都市",
-        "urban fantasy"
-      ],
-      "hair": [
-        "桃色ツインテール",
-        "pink twintails"
-      ],
+      "world": "異種族都市",
+      "hair": "ツインテール",
       "eyecolor": [
         "緑",
         "green eyes"
@@ -1579,10 +1415,8 @@ window.CHARACTER_LAB_REFERENCES=[
         "武装ケース",
         "fictional weapon case"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "ピンク"
     }
   },
   {
@@ -1590,19 +1424,12 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "ビリー・キッド",
     "series": "ゼンレスゾーンゼロ",
     "kind": "game",
-    "aliases": "billy",
+    "aliases": "Billy Kid",
     "source": "https://zenless.hoyoverse.com/ja-jp/main?catchSpider=1&page=news",
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "異種族都市",
-        "urban fantasy"
-      ],
-      "hair": [
-        "銀白のメカ頭部",
-        "silver white robotic head"
-      ],
+      "world": "異種族都市",
       "eyecolor": [
         "黄の発光眼",
         "yellow glowing eyes"
@@ -1627,14 +1454,16 @@ window.CHARACTER_LAB_REFERENCES=[
         "二丁の架空銃",
         "paired fictional blasters"
       ],
-      "race": [
-        "機械生命体",
-        "robotic humanoid"
-      ],
+      "race": "機械生命体",
       "detail": [
         "機械の顔",
         "robotic face"
-      ]
+      ],
+      "nonhuman": [
+        "機械の顔と発光する眼",
+        "robotic face, glowing eyes"
+      ],
+      "speech": "元気な短文"
     }
   },
   {
@@ -1642,19 +1471,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "猫又",
     "series": "ゼンレスゾーンゼロ",
     "kind": "game",
-    "aliases": "nekomata",
+    "aliases": "Nekomiya Mana",
     "source": "https://zenless.hoyoverse.com/ja-jp/main?catchSpider=1&page=news",
-    "age": "高校生相当（16〜18歳）",
+    "age": "18歳以下（設定に合わせる）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異種族都市",
-        "urban fantasy"
-      ],
-      "hair": [
-        "黒い短髪",
-        "short black hair"
-      ],
+      "world": "異種族都市",
+      "hair": "ショート",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -1675,18 +1498,15 @@ window.CHARACTER_LAB_REFERENCES=[
         "高速機動",
         "supernatural agility"
       ],
-      "weapon": [
-        "双短剣",
-        "dual daggers"
-      ],
-      "race": [
-        "猫の獣人",
-        "cat humanoid"
-      ],
-      "accessory": [
+      "weapon": "双短剣",
+      "race": "猫の獣人",
+      "haircolor": "黒",
+      "nonhuman": [
         "猫耳と二本の尾",
         "cat ears, two tails"
-      ]
+      ],
+      "speech": "元気な短文",
+      "combatstyle": "反射と回避"
     }
   },
   {
@@ -1694,19 +1514,12 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "フォン・ライカン",
     "series": "ゼンレスゾーンゼロ",
     "kind": "game",
-    "aliases": "lycaon",
+    "aliases": "Von Lycaon",
     "source": "https://zenless.hoyoverse.com/ja-jp/main?catchSpider=1&page=news",
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "異種族都市",
-        "urban fantasy"
-      ],
-      "hair": [
-        "白い狼の毛並み",
-        "white wolf fur"
-      ],
+      "world": "異種族都市",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -1725,20 +1538,23 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "power": [
         "氷の力",
-        "ice energy"
+        "ice magic, frost crystals"
       ],
       "weapon": [
         "機械脚の武装",
         "mechanical leg armor"
       ],
-      "race": [
-        "狼の獣人",
-        "wolf humanoid"
-      ],
+      "race": "狼の獣人",
       "detail": [
         "機械脚",
         "mechanical legs"
-      ]
+      ],
+      "nonhuman": [
+        "白狼の頭部と機械脚",
+        "white wolf head, mechanical legs"
+      ],
+      "speech": "淡々とした敬語",
+      "combatstyle": "重い武装で力強く動く"
     }
   },
   {
@@ -1746,19 +1562,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "アレクサンドリナ",
     "series": "ゼンレスゾーンゼロ",
     "kind": "game",
-    "aliases": "rina",
+    "aliases": "Alexandrina Sebastiane",
     "source": "https://zenless.hoyoverse.com/ja-jp/main?catchSpider=1&page=news",
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異種族都市",
-        "urban fantasy"
-      ],
-      "hair": [
-        "銀白の長髪",
-        "long silver white hair"
-      ],
+      "world": "異種族都市",
+      "hair": "ロングストレート",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -1783,10 +1593,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "浮遊人形",
         "floating dolls"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "銀白",
+      "speech": "柔らかいお姉さん口調",
+      "combatstyle": "仲間の支援"
     }
   },
   {
@@ -1794,23 +1604,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "クレタ・ベロボーグ",
     "series": "ゼンレスゾーンゼロ",
     "kind": "game",
-    "aliases": "koleda",
+    "aliases": "Koleda Belobog",
     "source": "https://zenless.hoyoverse.com/ja-jp/main?catchSpider=1&page=news",
-    "age": "高校生相当（16〜18歳）",
+    "age": "18歳以下（設定に合わせる）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異種族都市",
-        "urban fantasy"
-      ],
-      "hair": [
-        "赤いツインテール",
-        "red twintails"
-      ],
-      "eyecolor": [
-        "金",
-        "golden eyes"
-      ],
+      "world": "異種族都市",
+      "hair": "ツインテール",
+      "eyecolor": "金",
       "clothes": [
         "黄黒の工事作業服",
         "yellow black construction outfit"
@@ -1831,10 +1632,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "大型ハンマー",
         "large hammer"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "深紅",
+      "combatstyle": "重い武装で力強く動く"
     }
   },
   {
@@ -1842,23 +1642,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "早瀬ユウカ",
     "series": "ブルーアーカイブ",
     "kind": "game",
-    "aliases": "yuuka",
+    "aliases": "Hayase Yuuka",
     "source": "https://bluearchive.nexon.com/Home/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異能力学園",
-        "supernatural academy"
-      ],
-      "hair": [
-        "紺青の長いツインテール",
-        "long navy twintails"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "異能力学園",
+      "hair": "ツインテール",
+      "eyecolor": "紫",
       "clothes": [
         "青黒の学園制服",
         "blue black school uniform"
@@ -1879,14 +1670,11 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の携行火器",
         "fictional blaster"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
-      "accessory": [
-        "幾何学の光輪",
-        "geometric halo"
-      ]
+      "race": "人間",
+      "haircolor": "ダークネイビー",
+      "nonhuman": "幾何学の光輪",
+      "speech": "理屈を並べる口調",
+      "combatstyle": "仲間の支援"
     }
   },
   {
@@ -1894,19 +1682,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "小鳥遊ホシノ",
     "series": "ブルーアーカイブ",
     "kind": "game",
-    "aliases": "hoshino",
+    "aliases": "Takanashi Hoshino",
     "source": "https://bluearchive.nexon.com/Home/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異能力学園",
-        "supernatural academy"
-      ],
-      "hair": [
-        "桃色の長髪",
-        "long pink hair"
-      ],
+      "world": "異能力学園",
+      "hair": "ロングストレート",
       "eyecolor": [
         "青と黄のオッドアイ",
         "blue and yellow heterochromia"
@@ -1921,7 +1703,7 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "role": [
         "対策委員会の生徒",
-        "student committee member"
+        "student council member"
       ],
       "power": [
         "防御の連携",
@@ -1931,14 +1713,15 @@ window.CHARACTER_LAB_REFERENCES=[
         "盾と架空銃",
         "shield, fictional blaster"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
-      "accessory": [
+      "race": "人間",
+      "haircolor": "ピンク",
+      "nonhuman": [
         "桃色の光輪",
         "pink halo"
-      ]
+      ],
+      "speech": "ゆるい相づち",
+      "combatstyle": "仲間の支援",
+      "eyes": "異色瞳"
     }
   },
   {
@@ -1946,23 +1729,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "陸八魔アル",
     "series": "ブルーアーカイブ",
     "kind": "game",
-    "aliases": "aru",
+    "aliases": "Rikuhachima Aru",
     "source": "https://bluearchive.nexon.com/Home/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異能力学園",
-        "supernatural academy"
-      ],
-      "hair": [
-        "赤い長髪",
-        "long red hair"
-      ],
-      "eyecolor": [
-        "金",
-        "golden eyes"
-      ],
+      "world": "異能力学園",
+      "hair": "ロングストレート",
+      "eyecolor": "金",
       "clothes": [
         "赤黒の制服とコート",
         "red black uniform, coat"
@@ -1983,14 +1757,18 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の長銃",
         "fictional long blaster"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "角飾りと光輪",
         "horns, halo"
-      ]
+      ],
+      "haircolor": "深紅",
+      "nonhuman": [
+        "角と光輪",
+        "horns, halo"
+      ],
+      "speech": "芝居がかった口調",
+      "combatstyle": "遠距離からの支援"
     }
   },
   {
@@ -1998,23 +1776,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "空崎ヒナ",
     "series": "ブルーアーカイブ",
     "kind": "game",
-    "aliases": "hina",
+    "aliases": "Sorasaki Hina",
     "source": "https://bluearchive.nexon.com/Home/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異能力学園",
-        "supernatural academy"
-      ],
-      "hair": [
-        "白紫の長髪",
-        "long pale lavender hair"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "異能力学園",
+      "hair": "ロングストレート",
+      "eyecolor": "紫",
       "clothes": [
         "黒紫の軍服風制服",
         "black purple military-inspired uniform"
@@ -2035,14 +1804,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の重火器",
         "fictional heavy blaster"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
-      "accessory": [
+      "race": "人間",
+      "haircolor": "銀白",
+      "nonhuman": [
         "角と翼と光輪",
         "horns, wings, halo"
-      ]
+      ],
+      "combatstyle": "遠距離からの支援"
     }
   },
   {
@@ -2055,14 +1823,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "男性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "赤い短髪",
-        "short red hair"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ショート",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -2087,10 +1849,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "大斧",
         "greataxe"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "深紅",
+      "combatstyle": "重い武装で力強く動く"
     }
   },
   {
@@ -2103,18 +1864,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "金色の長髪",
-        "long blonde hair"
-      ],
-      "eyecolor": [
-        "金",
-        "golden eyes"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ロングストレート",
+      "eyecolor": "金",
       "clothes": [
         "白金の魔法使い服",
         "white gold mage robes"
@@ -2135,13 +1887,15 @@ window.CHARACTER_LAB_REFERENCES=[
         "魔法",
         "magic focus"
       ],
-      "race": [
-        "エルフ",
-        "elf"
-      ],
+      "race": "エルフ",
       "accessory": [
         "長い尖り耳",
         "pointed ears"
+      ],
+      "haircolor": "金",
+      "nonhuman": [
+        "長いエルフ耳",
+        "long pointed elf ears"
       ]
     }
   },
@@ -2150,19 +1904,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "ユーベル",
     "series": "葬送のフリーレン",
     "kind": "anime",
-    "aliases": "ubel",
+    "aliases": "Übel Ubel",
     "source": "https://frieren-anime.jp/character/index.html",
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "緑のサイドポニー",
-        "green side ponytail"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "サイドテール",
       "eyecolor": [
         "緑",
         "green eyes"
@@ -2183,14 +1931,11 @@ window.CHARACTER_LAB_REFERENCES=[
         "切断の魔法",
         "magical severing"
       ],
-      "weapon": [
-        "魔法杖",
-        "magic staff"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "weapon": "魔法杖",
+      "race": "人間",
+      "haircolor": "エメラルド",
+      "speech": "クールなタメ口",
+      "combatstyle": "精密な操作"
     }
   },
   {
@@ -2203,14 +1948,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "金色の短髪",
-        "short blonde hair"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ショート",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -2231,18 +1970,12 @@ window.CHARACTER_LAB_REFERENCES=[
         "分身魔法",
         "illusionary duplicates"
       ],
-      "weapon": [
-        "魔法杖",
-        "magic staff"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ],
-      "accessory": [
-        "丸眼鏡",
-        "round glasses"
-      ]
+      "weapon": "魔法杖",
+      "race": "人間",
+      "accessory": "丸眼鏡",
+      "haircolor": "金",
+      "speech": "無駄なく端的",
+      "combatstyle": "精密な操作"
     }
   },
   {
@@ -2255,14 +1988,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "金茶のロング",
-        "long light brown hair"
-      ],
+      "world": "終末世界",
+      "hair": "ロングストレート",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -2287,10 +2014,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の携行火器",
         "fictional blaster"
       ],
-      "race": [
-        "人造人間",
-        "android"
-      ]
+      "race": "人造人間",
+      "haircolor": "茶",
+      "combatstyle": "遠距離からの支援"
     }
   },
   {
@@ -2303,18 +2029,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "金色のボブ",
-        "blonde bob"
-      ],
-      "eyecolor": [
-        "金",
-        "amber eyes"
-      ],
+      "world": "終末世界",
+      "hair": "ボブ",
+      "eyecolor": "金",
       "clothes": [
         "黄黒の戦術服",
         "yellow black tactical outfit"
@@ -2335,10 +2052,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の発射装置",
         "fictional launcher"
       ],
-      "race": [
-        "人造人間",
-        "android"
-      ]
+      "race": "人造人間",
+      "haircolor": "金",
+      "speech": "元気な短文",
+      "combatstyle": "遠距離からの支援"
     }
   },
   {
@@ -2351,14 +2068,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "白いロング",
-        "long white hair"
-      ],
+      "world": "終末世界",
+      "hair": "ロングストレート",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -2367,10 +2078,7 @@ window.CHARACTER_LAB_REFERENCES=[
         "白青の制服",
         "white blue uniform"
       ],
-      "personality": [
-        "好奇心旺盛",
-        "enthusiastic curious"
-      ],
+      "personality": "好奇心旺盛",
       "role": [
         "戦闘用人造兵士",
         "android soldier"
@@ -2383,18 +2091,15 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の携行火器",
         "fictional blaster"
       ],
-      "race": [
-        "人造人間",
-        "android"
-      ],
-      "accessory": [
-        "丸眼鏡",
-        "round glasses"
-      ],
+      "race": "人造人間",
+      "accessory": "丸眼鏡",
       "detail": [
         "照準の光",
         "glowing targeting display"
-      ]
+      ],
+      "haircolor": "スノーホワイト",
+      "speech": "元気な短文",
+      "combatstyle": "遠距離からの支援"
     }
   },
   {
@@ -2407,14 +2112,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "茶色の長髪",
-        "long brown hair"
-      ],
+      "world": "終末世界",
+      "hair": "ロングストレート",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -2439,10 +2138,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の重火器",
         "fictional heavy blaster"
       ],
-      "race": [
-        "人造人間",
-        "android"
-      ]
+      "race": "人造人間",
+      "haircolor": "茶",
+      "combatstyle": "重い武装で力強く動く"
     }
   },
   {
@@ -2450,19 +2148,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "アリス",
     "series": "勝利の女神：NIKKE",
     "kind": "game",
-    "aliases": "alice nikke",
+    "aliases": "Alice",
     "source": "https://nikke-jp.com/",
-    "age": "高校生相当（16〜18歳）",
+    "age": "18歳以下（設定に合わせる）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "桃色ツインテール",
-        "pink twintails"
-      ],
+      "world": "終末世界",
+      "hair": "ツインテール",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -2487,14 +2179,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の長銃",
         "fictional long blaster"
       ],
-      "race": [
-        "人造人間",
-        "android"
-      ],
+      "race": "人造人間",
       "accessory": [
         "兎耳型ヘッドセット",
         "rabbit-ear headset"
-      ]
+      ],
+      "haircolor": "ピンク",
+      "combatstyle": "遠距離からの支援"
     }
   },
   {
@@ -2502,19 +2193,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "アルトリア・ペンドラゴン",
     "series": "Fate/Grand Order",
     "kind": "game",
-    "aliases": "artoria",
+    "aliases": "Artoria Altria Pendragon",
     "source": "https://www.fate-go.jp/servant/",
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "魔導文明",
-        "magical civilization"
-      ],
-      "hair": [
-        "金髪の編み込みお団子",
-        "blonde braided bun"
-      ],
+      "world": "魔導文明",
+      "hair": "編み込みお団子",
       "eyecolor": [
         "緑",
         "green eyes"
@@ -2546,7 +2231,9 @@ window.CHARACTER_LAB_REFERENCES=[
       "accessory": [
         "青いリボン",
         "blue ribbon"
-      ]
+      ],
+      "haircolor": "金",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -2554,23 +2241,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "マシュ・キリエライト",
     "series": "Fate/Grand Order",
     "kind": "game",
-    "aliases": "mash",
+    "aliases": "Mash Kyrielight",
     "source": "https://www.fate-go.jp/servant/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "魔導文明",
-        "magical civilization"
-      ],
-      "hair": [
-        "淡紫の片目隠れボブ",
-        "lavender bob, hair over one eye"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "魔導文明",
+      "hair": "ボブ",
+      "eyecolor": "紫",
       "clothes": [
         "黒紫の防御鎧",
         "black purple defensive armor"
@@ -2594,7 +2272,11 @@ window.CHARACTER_LAB_REFERENCES=[
       "race": [
         "半英霊",
         "demi heroic spirit"
-      ]
+      ],
+      "bangs": "片目を覆う前髪",
+      "haircolor": "ラベンダー",
+      "speech": "淡々とした敬語",
+      "combatstyle": "仲間の支援"
     }
   },
   {
@@ -2602,23 +2284,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "ジャンヌ・ダルク",
     "series": "Fate/Grand Order",
     "kind": "game",
-    "aliases": "jeanne",
+    "aliases": "Jeanne d'Arc",
     "source": "https://www.fate-go.jp/servant/",
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "魔導文明",
-        "magical civilization"
-      ],
-      "hair": [
-        "金髪の長い三つ編み",
-        "long blonde braid"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "魔導文明",
+      "hair": "三つ編み",
+      "eyecolor": "紫",
       "clothes": [
         "白銀の聖騎士装束",
         "white silver holy knight outfit"
@@ -2627,10 +2300,7 @@ window.CHARACTER_LAB_REFERENCES=[
         "信仰深く慈愛的",
         "faithful compassionate"
       ],
-      "role": [
-        "聖女",
-        "saint"
-      ],
+      "role": "聖女",
       "power": [
         "聖なる守護",
         "holy protection"
@@ -2642,7 +2312,10 @@ window.CHARACTER_LAB_REFERENCES=[
       "race": [
         "英霊",
         "heroic spirit"
-      ]
+      ],
+      "haircolor": "金",
+      "speech": "淡々とした敬語",
+      "combatstyle": "仲間の支援"
     }
   },
   {
@@ -2655,14 +2328,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "魔導文明",
-        "magical civilization"
-      ],
-      "hair": [
-        "金色の逆立つ短髪",
-        "spiky blonde hair"
-      ],
+      "world": "魔導文明",
+      "hair": "スパイキーショート",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -2690,7 +2357,8 @@ window.CHARACTER_LAB_REFERENCES=[
       "race": [
         "英霊",
         "heroic spirit"
-      ]
+      ],
+      "haircolor": "金"
     }
   },
   {
@@ -2703,18 +2371,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "魔導文明",
-        "magical civilization"
-      ],
-      "hair": [
-        "白い長髪",
-        "long white hair"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "魔導文明",
+      "hair": "ロングストレート",
+      "eyecolor": "紫",
       "clothes": [
         "白紫の魔術師ローブ",
         "white purple wizard robes"
@@ -2731,14 +2390,14 @@ window.CHARACTER_LAB_REFERENCES=[
         "幻術と花の魔法",
         "illusion magic, flowers"
       ],
-      "weapon": [
-        "魔法杖",
-        "magic staff"
-      ],
+      "weapon": "魔法杖",
       "race": [
         "半夢魔",
         "half dream spirit"
-      ]
+      ],
+      "haircolor": "スノーホワイト",
+      "speech": "冗談を交えた丁寧語",
+      "combatstyle": "仲間の支援"
     }
   },
   {
@@ -2751,14 +2410,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "茶色の長髪",
-        "long brown hair"
-      ],
+      "world": "終末世界",
+      "hair": "ロングストレート",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -2783,14 +2436,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "術の指輪",
         "magical rings"
       ],
-      "race": [
-        "兎の獣人",
-        "rabbit humanoid"
-      ],
-      "accessory": [
+      "race": "兎の獣人",
+      "haircolor": "茶",
+      "nonhuman": [
         "長い兎耳",
         "long rabbit ears"
-      ]
+      ],
+      "speech": "丁寧で控えめ"
     }
   },
   {
@@ -2803,26 +2455,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "黒い長髪",
-        "long black hair"
-      ],
-      "eyecolor": [
-        "金",
-        "golden eyes"
-      ],
+      "world": "終末世界",
+      "hair": "ロングストレート",
+      "eyecolor": "金",
       "clothes": [
         "黒白の配達員制服",
         "black white courier uniform"
       ],
-      "personality": [
-        "無口で冷静",
-        "quiet composed"
-      ],
+      "personality": "無口で冷静",
       "role": [
         "運送会社の配達員",
         "courier"
@@ -2831,18 +2471,15 @@ window.CHARACTER_LAB_REFERENCES=[
         "剣の術",
         "sword arts"
       ],
-      "weapon": [
-        "双剣",
-        "dual swords"
-      ],
-      "race": [
-        "狼の獣人",
-        "wolf humanoid"
-      ],
-      "accessory": [
+      "weapon": "双剣",
+      "race": "狼の獣人",
+      "haircolor": "黒",
+      "nonhuman": [
         "狼耳と尾",
-        "wolf ears, tail"
-      ]
+        "wolf ears, wolf tail"
+      ],
+      "speech": "無駄なく端的",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -2855,18 +2492,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "赤いショート",
-        "short red hair"
-      ],
-      "eyecolor": [
-        "金",
-        "golden eyes"
-      ],
+      "world": "終末世界",
+      "hair": "ショート",
+      "eyecolor": "金",
       "clothes": [
         "黒赤の配達員制服",
         "black red courier uniform"
@@ -2891,10 +2519,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "天使型種族",
         "angelic humanoid"
       ],
-      "accessory": [
+      "haircolor": "深紅",
+      "nonhuman": [
         "光輪と光の翼",
         "halo, luminous wings"
-      ]
+      ],
+      "speech": "元気な短文",
+      "combatstyle": "遠距離からの支援"
     }
   },
   {
@@ -2907,14 +2538,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "銀白の短髪",
-        "short silver hair"
-      ],
+      "world": "終末世界",
+      "hair": "ショート",
       "eyecolor": [
         "灰",
         "gray eyes"
@@ -2943,7 +2568,8 @@ window.CHARACTER_LAB_REFERENCES=[
         "雪豹の獣人",
         "snow leopard humanoid"
       ],
-      "accessory": [
+      "haircolor": "銀白",
+      "nonhuman": [
         "雪豹耳と尾",
         "snow leopard ears, tail"
       ]
@@ -2954,19 +2580,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "ケルシー",
     "series": "アークナイツ",
     "kind": "game",
-    "aliases": "kaltsit",
+    "aliases": "Kal'tsit Kaltsit",
     "source": "https://www.arknights.jp/",
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "終末世界",
-        "post-apocalyptic world"
-      ],
-      "hair": [
-        "白いショートボブ",
-        "short white bob"
-      ],
+      "world": "終末世界",
+      "hair": "ボブ",
       "eyecolor": [
         "緑",
         "green eyes"
@@ -2995,10 +2615,12 @@ window.CHARACTER_LAB_REFERENCES=[
         "猫科の獣人",
         "feline humanoid"
       ],
-      "accessory": [
+      "haircolor": "スノーホワイト",
+      "nonhuman": [
         "猫耳",
         "cat ears"
-      ]
+      ],
+      "speech": "落ち着いた説明口調"
     }
   },
   {
@@ -3011,14 +2633,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "男性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "黒いくせ毛",
-        "messy black hair"
-      ],
+      "world": "現代日本",
+      "hair": "くせ毛ショート",
       "eyecolor": [
         "灰黒",
         "dark gray eyes"
@@ -3043,14 +2659,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "短剣と架空銃",
         "dagger, fictional blaster"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "白い仮面",
         "white mask"
-      ]
+      ],
+      "haircolor": "黒",
+      "speech": "無駄なく端的"
     }
   },
   {
@@ -3058,19 +2673,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "高巻杏",
     "series": "ペルソナ5",
     "kind": "game",
-    "aliases": "ann",
+    "aliases": "Ann Takamaki",
     "source": "https://p5r.jp/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "金髪ツインテール",
-        "blonde twintails"
-      ],
+      "world": "現代日本",
+      "hair": "ツインテール",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -3091,18 +2700,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "炎のペルソナ",
         "fire persona"
       ],
-      "weapon": [
-        "鞭",
-        "whip"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "weapon": "鞭",
+      "race": "人間",
       "accessory": [
         "猫型仮面",
         "cat mask"
-      ]
+      ],
+      "haircolor": "金"
     }
   },
   {
@@ -3110,19 +2714,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "坂本竜司",
     "series": "ペルソナ5",
     "kind": "game",
-    "aliases": "ryuji",
+    "aliases": "Ryuji Sakamoto",
     "source": "https://p5r.jp/",
     "age": "高校生相当（16〜18歳）",
     "gender": "男性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "金色の短髪",
-        "short blonde hair"
-      ],
+      "world": "現代日本",
+      "hair": "ショート",
       "eyecolor": [
         "茶",
         "brown eyes"
@@ -3147,14 +2745,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "打撃武器",
         "blunt fantasy weapon"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "髑髏の仮面",
         "skull mask"
-      ]
+      ],
+      "haircolor": "金",
+      "speech": "元気な短文"
     }
   },
   {
@@ -3162,23 +2759,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "新島真",
     "series": "ペルソナ5",
     "kind": "game",
-    "aliases": "makoto",
+    "aliases": "Makoto Niijima",
     "source": "https://p5r.jp/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "茶色のショートボブ",
-        "short brown bob"
-      ],
-      "eyecolor": [
-        "赤茶",
-        "reddish brown eyes"
-      ],
+      "world": "現代日本",
+      "hair": "ボブ",
+      "eyecolor": "赤茶",
       "clothes": [
         "黒青の装甲スーツ",
         "black blue armored suit"
@@ -3187,10 +2775,7 @@ window.CHARACTER_LAB_REFERENCES=[
         "真面目で論理的",
         "serious logical"
       ],
-      "role": [
-        "生徒会長",
-        "student council president"
-      ],
+      "role": "生徒会長",
       "power": [
         "核熱のペルソナ",
         "nuclear energy persona"
@@ -3199,14 +2784,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "格闘用手甲",
         "armored gauntlets"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "金属仮面",
         "metal mask"
-      ]
+      ],
+      "haircolor": "モカブラウン",
+      "speech": "理屈を並べる口調"
     }
   },
   {
@@ -3214,19 +2798,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "佐倉双葉",
     "series": "ペルソナ5",
     "kind": "game",
-    "aliases": "futaba",
+    "aliases": "Futaba Sakura",
     "source": "https://p5r.jp/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "橙色の長髪",
-        "long orange hair"
-      ],
+      "world": "現代日本",
+      "hair": "ロングストレート",
       "eyecolor": [
         "茶",
         "brown eyes"
@@ -3251,18 +2829,14 @@ window.CHARACTER_LAB_REFERENCES=[
         "仮想端末",
         "holographic terminal"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
-      "accessory": [
-        "丸眼鏡",
-        "round glasses"
-      ],
+      "race": "人間",
+      "accessory": "丸眼鏡",
       "detail": [
         "情報の可視化",
         "holographic data displays"
-      ]
+      ],
+      "haircolor": "オレンジ",
+      "combatstyle": "仲間の支援"
     }
   },
   {
@@ -3275,18 +2849,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "男性",
     "fields": {
-      "world": [
-        "仮想世界・ゲーム世界",
-        "virtual game world"
-      ],
-      "hair": [
-        "黒い短髪",
-        "short black hair"
-      ],
-      "eyecolor": [
-        "黒",
-        "black eyes"
-      ],
+      "world": "仮想世界・ゲーム世界",
+      "hair": "ショート",
+      "eyecolor": "黒",
       "clothes": [
         "黒い剣士コート",
         "black swordsman coat"
@@ -3303,14 +2868,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "高速剣技",
         "high-speed sword skills"
       ],
-      "weapon": [
-        "双剣",
-        "dual swords"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "weapon": "双剣",
+      "race": "人間",
+      "haircolor": "黒",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -3323,14 +2884,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "仮想世界・ゲーム世界",
-        "virtual game world"
-      ],
-      "hair": [
-        "栗色のロング",
-        "long chestnut hair"
-      ],
+      "world": "仮想世界・ゲーム世界",
+      "hair": "ロングストレート",
       "eyecolor": [
         "茶",
         "brown eyes"
@@ -3351,14 +2906,11 @@ window.CHARACTER_LAB_REFERENCES=[
         "高速の突き技",
         "rapid thrust techniques"
       ],
-      "weapon": [
-        "細剣",
-        "rapier"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "weapon": "細剣",
+      "race": "人間",
+      "haircolor": "栗色",
+      "speech": "親しげな敬語",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -3371,14 +2923,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "仮想世界・ゲーム世界",
-        "virtual game world"
-      ],
-      "hair": [
-        "水色のショート",
-        "short aqua hair"
-      ],
+      "world": "仮想世界・ゲーム世界",
+      "hair": "ショート",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -3403,10 +2949,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の長銃",
         "fictional long blaster"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "アイスブルー",
+      "speech": "クールなタメ口",
+      "combatstyle": "精密な操作"
     }
   },
   {
@@ -3419,14 +2965,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "仮想世界・ゲーム世界",
-        "virtual game world"
-      ],
-      "hair": [
-        "金髪ポニーテール",
-        "blonde ponytail"
-      ],
+      "world": "仮想世界・ゲーム世界",
+      "hair": "ポニーテール",
       "eyecolor": [
         "緑",
         "green eyes"
@@ -3447,18 +2987,18 @@ window.CHARACTER_LAB_REFERENCES=[
         "飛行と風の魔法",
         "flight, wind magic"
       ],
-      "weapon": [
-        "片手剣",
-        "sword"
-      ],
+      "weapon": "片手剣",
       "race": [
         "妖精型アバター",
         "fairy avatar"
       ],
-      "accessory": [
+      "haircolor": "金",
+      "nonhuman": [
         "尖り耳と透明な翼",
         "pointed ears, transparent wings"
-      ]
+      ],
+      "speech": "元気な短文",
+      "combatstyle": "近接と魔法の併用"
     }
   },
   {
@@ -3466,19 +3006,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "アリス・ツーベルク",
     "series": "ソードアート・オンライン",
     "kind": "anime",
-    "aliases": "alice sao",
+    "aliases": "Alice Zuberg",
     "source": "https://sao-alicization.net/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "仮想世界・ゲーム世界",
-        "virtual game world"
-      ],
-      "hair": [
-        "金髪ロング",
-        "long blonde hair"
-      ],
+      "world": "仮想世界・ゲーム世界",
+      "hair": "ロングストレート",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -3506,7 +3040,9 @@ window.CHARACTER_LAB_REFERENCES=[
       "race": [
         "人工知性",
         "artificial intelligence"
-      ]
+      ],
+      "haircolor": "金",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -3519,18 +3055,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "男性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "黒い短髪",
-        "short black hair"
-      ],
-      "eyecolor": [
-        "黒",
-        "black eyes"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ショート",
+      "eyecolor": "黒",
       "clothes": [
         "黒橙のジャージ",
         "black orange tracksuit"
@@ -3547,14 +3074,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "死に戻り",
         "time reset after death"
       ],
-      "weapon": [
-        "武器なし",
-        "no weapon"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "weapon": "武器なし",
+      "race": "人間",
+      "haircolor": "茶"
     }
   },
   {
@@ -3567,18 +3089,9 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "銀白の長髪",
-        "long silver hair"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ロングストレート",
+      "eyecolor": "紫",
       "clothes": [
         "白紫のローブ",
         "white lavender robe"
@@ -3597,15 +3110,17 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "weapon": [
         "魔法",
-        "magic"
+        "magic focus"
       ],
-      "race": [
-        "ハーフエルフ",
-        "half elf"
-      ],
+      "race": "ハーフエルフ",
       "accessory": [
         "尖り耳と花飾り",
         "pointed ears, flower hair ornament"
+      ],
+      "haircolor": "銀白",
+      "nonhuman": [
+        "長いエルフ耳",
+        "long pointed elf ears"
       ]
     }
   },
@@ -3619,14 +3134,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "水色の片目隠れボブ",
-        "aqua bob, hair over one eye"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ボブ",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -3658,7 +3167,10 @@ window.CHARACTER_LAB_REFERENCES=[
       "accessory": [
         "花の髪飾り",
         "flower hair ornament"
-      ]
+      ],
+      "bangs": "片目を覆う前髪",
+      "haircolor": "アイスブルー",
+      "combatstyle": "近接と魔法の併用"
     }
   },
   {
@@ -3671,14 +3183,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "桃色の片目隠れボブ",
-        "pink bob, hair over one eye"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ボブ",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -3701,12 +3207,16 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "weapon": [
         "魔法",
-        "magic"
+        "magic focus"
       ],
       "race": [
         "鬼族",
         "oni"
-      ]
+      ],
+      "bangs": "片目を覆う前髪",
+      "haircolor": "ピンク",
+      "speech": "毒舌気味",
+      "combatstyle": "近接と魔法の併用"
     }
   },
   {
@@ -3719,14 +3229,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "子ども（6〜12歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "金色の縦ロール",
-        "blonde drill twintails"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ツインドリル",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -3762,6 +3266,14 @@ window.CHARACTER_LAB_REFERENCES=[
       "detail": [
         "蝶の瞳孔",
         "butterfly pupils"
+      ],
+      "haircolor": "金",
+      "speech": "高飛車なお嬢様口調",
+      "combatstyle": "空間制御",
+      "eyes": "特殊な瞳孔",
+      "pupil": [
+        "蝶の瞳孔",
+        "butterfly pupils"
       ]
     }
   },
@@ -3775,14 +3287,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "男性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "茶色の短髪",
-        "short brown hair"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ショート",
       "eyecolor": [
         "緑",
         "green eyes"
@@ -3795,22 +3301,15 @@ window.CHARACTER_LAB_REFERENCES=[
         "現実主義で機転が利く",
         "pragmatic resourceful"
       ],
-      "role": [
-        "冒険者",
-        "adventurer"
-      ],
+      "role": "冒険者",
       "power": [
         "盗むスキルと初級魔法",
         "steal skill, basic magic"
       ],
-      "weapon": [
-        "片手剣",
-        "sword"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "weapon": "片手剣",
+      "race": "人間",
+      "haircolor": "茶",
+      "speech": "ツッコミが鋭い"
     }
   },
   {
@@ -3823,14 +3322,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "青い長いポニー",
-        "long blue ponytail"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ポニーテール",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -3851,14 +3344,14 @@ window.CHARACTER_LAB_REFERENCES=[
         "浄化と回復",
         "purification, healing magic"
       ],
-      "weapon": [
-        "魔法杖",
-        "magic staff"
-      ],
+      "weapon": "魔法杖",
       "race": [
         "神格存在",
         "deity"
-      ]
+      ],
+      "haircolor": "青",
+      "speech": "元気な短文",
+      "combatstyle": "仲間の支援"
     }
   },
   {
@@ -3871,14 +3364,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "中学生相当（13〜15歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "茶黒のボブ",
-        "dark brown bob"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ボブ",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -3899,10 +3386,7 @@ window.CHARACTER_LAB_REFERENCES=[
         "爆裂魔法",
         "explosion magic"
       ],
-      "weapon": [
-        "魔法杖",
-        "magic staff"
-      ],
+      "weapon": "魔法杖",
       "race": [
         "紅魔族",
         "crimson demon clan"
@@ -3910,7 +3394,9 @@ window.CHARACTER_LAB_REFERENCES=[
       "accessory": [
         "大きな魔女帽",
         "large witch hat"
-      ]
+      ],
+      "haircolor": "モカブラウン",
+      "speech": "芝居がかった口調"
     }
   },
   {
@@ -3923,14 +3409,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "王道ファンタジー",
-        "fantasy world"
-      ],
-      "hair": [
-        "金髪ポニーテール",
-        "blonde ponytail"
-      ],
+      "world": "王道ファンタジー",
+      "hair": "ポニーテール",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -3955,10 +3435,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "大剣",
         "greatsword"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "金",
+      "combatstyle": "結界で防護"
     }
   },
   {
@@ -3966,19 +3445,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "錦木千束",
     "series": "リコリス・リコイル",
     "kind": "anime",
-    "aliases": "chisato",
+    "aliases": "Chisato Nishikigi",
     "source": "https://lycoris-recoil.com/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "金髪ボブ",
-        "blonde bob"
-      ],
+      "world": "現代日本",
+      "hair": "ボブ",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -4003,14 +3476,14 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の携行火器",
         "fictional blaster"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "赤い髪リボン",
         "red hair ribbon"
-      ]
+      ],
+      "haircolor": "金",
+      "speech": "元気な短文",
+      "combatstyle": "反射と回避"
     }
   },
   {
@@ -4018,23 +3491,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "井ノ上たきな",
     "series": "リコリス・リコイル",
     "kind": "anime",
-    "aliases": "takina",
+    "aliases": "Takina Inoue",
     "source": "https://lycoris-recoil.com/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "黒いロングストレート",
-        "long straight black hair"
-      ],
-      "eyecolor": [
-        "紫",
-        "violet eyes"
-      ],
+      "world": "現代日本",
+      "hair": "ロングストレート",
+      "eyecolor": "紫",
       "clothes": [
         "青灰の学園風制服",
         "blue gray school-style uniform"
@@ -4055,10 +3519,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "架空の携行火器",
         "fictional blaster"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "黒",
+      "speech": "淡々とした敬語",
+      "combatstyle": "精密な操作"
     }
   },
   {
@@ -4071,14 +3535,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "子ども（6〜12歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "金髪の長いツインテール",
-        "long blonde twintails"
-      ],
+      "world": "現代日本",
+      "hair": "ツインテール",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -4091,10 +3549,7 @@ window.CHARACTER_LAB_REFERENCES=[
         "気ままで頭脳明晰",
         "easygoing clever"
       ],
-      "role": [
-        "ハッカー",
-        "hacker"
-      ],
+      "role": "ハッカー",
       "power": [
         "情報解析",
         "information analysis"
@@ -4103,10 +3558,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "ノートPC",
         "laptop"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "金",
+      "combatstyle": "日常活用中心"
     }
   },
   {
@@ -4114,19 +3568,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "後藤ひとり",
     "series": "ぼっち・ざ・ろっく！",
     "kind": "anime",
-    "aliases": "bocchi",
+    "aliases": "Hitori Gotoh Bocchi",
     "source": "https://bocchi.rocks/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "桃色ロングと横結び",
-        "long pink hair, side tie"
-      ],
+      "world": "現代日本",
+      "hair": "サイドテール",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -4145,22 +3593,18 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "power": "能力なし",
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "青黄の四角髪飾り",
         "blue yellow cube hair clips"
       ],
-      "combatstyle": [
-        "戦闘はしない",
-        ""
-      ],
+      "combatstyle": "戦闘はしない",
       "hobby": [
         "エレキギター",
         "electric guitar"
-      ]
+      ],
+      "haircolor": "ピンク",
+      "speech": "丁寧で控えめ"
     }
   },
   {
@@ -4168,19 +3612,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "伊地知虹夏",
     "series": "ぼっち・ざ・ろっく！",
     "kind": "anime",
-    "aliases": "nijika",
+    "aliases": "Nijika Ijichi",
     "source": "https://bocchi.rocks/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "金髪サイドポニー",
-        "blonde side ponytail"
-      ],
+      "world": "現代日本",
+      "hair": "サイドテール",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -4199,22 +3637,18 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "power": "能力なし",
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "赤い髪リボン",
         "red hair ribbon"
       ],
-      "combatstyle": [
-        "戦闘はしない",
-        ""
-      ],
+      "combatstyle": "戦闘はしない",
       "hobby": [
         "ドラム",
         "drum kit"
-      ]
+      ],
+      "haircolor": "金",
+      "speech": "元気な短文"
     }
   },
   {
@@ -4222,19 +3656,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "山田リョウ",
     "series": "ぼっち・ざ・ろっく！",
     "kind": "anime",
-    "aliases": "ryo",
+    "aliases": "Ryo Yamada",
     "source": "https://bocchi.rocks/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "青いショートボブ",
-        "short blue bob"
-      ],
+      "world": "現代日本",
+      "hair": "ボブ",
       "eyecolor": [
         "黄",
         "yellow eyes"
@@ -4253,18 +3681,14 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "power": "能力なし",
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ],
-      "combatstyle": [
-        "戦闘はしない",
-        ""
-      ],
+      "race": "人間",
+      "combatstyle": "戦闘はしない",
       "hobby": [
         "ベースギター",
         "bass guitar"
-      ]
+      ],
+      "haircolor": "青",
+      "speech": "ゆるい相づち"
     }
   },
   {
@@ -4272,23 +3696,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "喜多郁代",
     "series": "ぼっち・ざ・ろっく！",
     "kind": "anime",
-    "aliases": "ikuyo",
+    "aliases": "Ikuyo Kita",
     "source": "https://bocchi.rocks/",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "赤いサイドポニー",
-        "red side ponytail"
-      ],
-      "eyecolor": [
-        "黄緑",
-        "yellow green eyes"
-      ],
+      "world": "現代日本",
+      "hair": "サイドテール",
+      "eyecolor": "黄緑",
       "clothes": [
         "明るい色の私服",
         "bright casual outfit"
@@ -4303,18 +3718,14 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "power": "能力なし",
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ],
-      "combatstyle": [
-        "戦闘はしない",
-        ""
-      ],
+      "race": "人間",
+      "combatstyle": "戦闘はしない",
       "hobby": [
         "エレキギター",
         "electric guitar"
-      ]
+      ],
+      "haircolor": "深紅",
+      "speech": "元気な短文"
     }
   },
   {
@@ -4322,19 +3733,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "五条悟",
     "series": "呪術廻戦",
     "kind": "anime",
-    "aliases": "gojo",
+    "aliases": "Satoru Gojo",
     "source": "https://jujutsukaisen.jp/character/index_1st.php",
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "異能力学園",
-        "supernatural academy"
-      ],
-      "hair": [
-        "白い逆立つ短髪",
-        "spiky white hair"
-      ],
+      "world": "異能力学園",
+      "hair": "スパイキーショート",
       "eyecolor": [
         "鮮青",
         "bright blue eyes"
@@ -4356,14 +3761,14 @@ window.CHARACTER_LAB_REFERENCES=[
         "infinity, spatial manipulation"
       ],
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "黒い目隠し",
         "black blindfold"
-      ]
+      ],
+      "haircolor": "スノーホワイト",
+      "speech": "冗談を交えた丁寧語",
+      "combatstyle": "空間制御"
     }
   },
   {
@@ -4371,19 +3776,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "虎杖悠仁",
     "series": "呪術廻戦",
     "kind": "anime",
-    "aliases": "yuji",
+    "aliases": "Yuji Itadori",
     "source": "https://jujutsukaisen.jp/character/index_1st.php",
     "age": "高校生相当（16〜18歳）",
     "gender": "男性",
     "fields": {
-      "world": [
-        "異能力学園",
-        "supernatural academy"
-      ],
-      "hair": [
-        "桃色の短髪",
-        "short pink hair"
-      ],
+      "world": "異能力学園",
+      "hair": "ショート",
       "eyecolor": [
         "茶",
         "brown eyes"
@@ -4408,10 +3807,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "格闘",
         "hand-to-hand combat"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "ピンク",
+      "speech": "元気な短文",
+      "combatstyle": "近接と魔法の併用"
     }
   },
   {
@@ -4419,19 +3818,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "伏黒恵",
     "series": "呪術廻戦",
     "kind": "anime",
-    "aliases": "megumi",
+    "aliases": "Megumi Fushiguro",
     "source": "https://jujutsukaisen.jp/character/index_1st.php",
     "age": "高校生相当（16〜18歳）",
     "gender": "男性",
     "fields": {
-      "world": [
-        "異能力学園",
-        "supernatural academy"
-      ],
-      "hair": [
-        "黒い逆立つ髪",
-        "spiky black hair"
-      ],
+      "world": "異能力学園",
+      "hair": "スパイキーショート",
       "eyecolor": [
         "緑黒",
         "dark green eyes"
@@ -4456,10 +3849,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "式神",
         "summoned familiars"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "黒",
+      "speech": "無駄なく端的",
+      "combatstyle": "召喚した使い魔と協力"
     }
   },
   {
@@ -4467,19 +3860,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "釘崎野薔薇",
     "series": "呪術廻戦",
     "kind": "anime",
-    "aliases": "nobara",
+    "aliases": "Nobara Kugisaki",
     "source": "https://jujutsukaisen.jp/character/index_1st.php",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異能力学園",
-        "supernatural academy"
-      ],
-      "hair": [
-        "橙茶のボブ",
-        "orange brown bob"
-      ],
+      "world": "異能力学園",
+      "hair": "ボブ",
       "eyecolor": [
         "茶",
         "brown eyes"
@@ -4504,10 +3891,9 @@ window.CHARACTER_LAB_REFERENCES=[
         "槌と呪具",
         "hammer, ritual implements"
       ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "モカブラウン",
+      "combatstyle": "近接と魔法の併用"
     }
   },
   {
@@ -4515,23 +3901,14 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "禪院真希",
     "series": "呪術廻戦",
     "kind": "anime",
-    "aliases": "maki",
+    "aliases": "Maki Zenin",
     "source": "https://jujutsukaisen.jp/character/index_1st.php",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "異能力学園",
-        "supernatural academy"
-      ],
-      "hair": [
-        "緑黒のポニーテール",
-        "dark green ponytail"
-      ],
-      "eyecolor": [
-        "金",
-        "golden eyes"
-      ],
+      "world": "異能力学園",
+      "hair": "ポニーテール",
+      "eyecolor": "金",
       "clothes": [
         "黒い学園制服",
         "black school uniform"
@@ -4552,14 +3929,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "長柄呪具",
         "fantasy polearm"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "眼鏡",
         "glasses"
-      ]
+      ],
+      "haircolor": "黒×緑グラデ",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -4572,14 +3948,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "男性",
     "fields": {
-      "world": [
-        "怪異・都市伝説",
-        "urban supernatural"
-      ],
-      "hair": [
-        "金色の乱れた短髪",
-        "messy blonde hair"
-      ],
+      "world": "怪異・都市伝説",
+      "hair": "くせ毛ショート",
       "eyecolor": [
         "茶",
         "brown eyes"
@@ -4607,7 +3977,9 @@ window.CHARACTER_LAB_REFERENCES=[
       "race": [
         "悪魔との融合体",
         "human devil hybrid"
-      ]
+      ],
+      "haircolor": "金",
+      "speech": "豪快な口調"
     }
   },
   {
@@ -4620,14 +3992,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "怪異・都市伝説",
-        "urban supernatural"
-      ],
-      "hair": [
-        "金桃の長髪",
-        "long strawberry blonde hair"
-      ],
+      "world": "怪異・都市伝説",
+      "hair": "ロングストレート",
       "eyecolor": [
         "赤黄の十字瞳",
         "red yellow cross pupils"
@@ -4656,9 +4022,16 @@ window.CHARACTER_LAB_REFERENCES=[
         "魔人",
         "fiend"
       ],
-      "accessory": [
+      "haircolor": "ローズゴールド",
+      "nonhuman": [
         "赤い角",
         "red horns"
+      ],
+      "speech": "豪快な口調",
+      "eyes": "特殊な瞳孔",
+      "pupil": [
+        "十字の瞳孔",
+        "cross-shaped pupils"
       ]
     }
   },
@@ -4667,19 +4040,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "早川アキ",
     "series": "チェンソーマン",
     "kind": "anime",
-    "aliases": "aki",
+    "aliases": "Aki Hayakawa",
     "source": "https://www.chainsawman.dog/tvseries/character/",
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
-      "world": [
-        "怪異・都市伝説",
-        "urban supernatural"
-      ],
-      "hair": [
-        "黒髪のトップノット",
-        "black topknot"
-      ],
+      "world": "怪異・都市伝説",
+      "hair": "高いお団子",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -4700,14 +4067,11 @@ window.CHARACTER_LAB_REFERENCES=[
         "悪魔との契約",
         "supernatural pacts"
       ],
-      "weapon": [
-        "刀",
-        "katana"
-      ],
-      "race": [
-        "人間",
-        "human"
-      ]
+      "weapon": "刀",
+      "race": "人間",
+      "haircolor": "黒",
+      "speech": "無駄なく端的",
+      "combatstyle": "剣術中心"
     }
   },
   {
@@ -4720,14 +4084,8 @@ window.CHARACTER_LAB_REFERENCES=[
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
-      "world": [
-        "怪異・都市伝説",
-        "urban supernatural"
-      ],
-      "hair": [
-        "赤茶の長い三つ編み",
-        "long auburn braid"
-      ],
+      "world": "怪異・都市伝説",
+      "hair": "三つ編み",
       "eyecolor": [
         "黄の同心円瞳",
         "yellow concentric-ring eyes"
@@ -4749,9 +4107,12 @@ window.CHARACTER_LAB_REFERENCES=[
         "supernatural control"
       ],
       "weapon": "武器なし",
-      "race": [
-        "悪魔",
-        "devil"
+      "race": "悪魔",
+      "haircolor": "銅色",
+      "eyes": "特殊な瞳孔",
+      "pupil": [
+        "同心円の瞳孔",
+        "concentric ring pupils"
       ]
     }
   },
@@ -4760,19 +4121,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "平沢唯",
     "series": "けいおん！",
     "kind": "anime",
-    "aliases": "yui",
+    "aliases": "Yui Hirasawa",
     "source": "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara.html",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "茶色のボブ",
-        "brown bob"
-      ],
+      "world": "現代日本",
+      "hair": "ボブ",
       "eyecolor": [
         "茶",
         "brown eyes"
@@ -4791,22 +4146,18 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "power": "能力なし",
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "黄色い髪ピン",
         "yellow hairpins"
       ],
-      "combatstyle": [
-        "戦闘はしない",
-        ""
-      ],
+      "combatstyle": "戦闘はしない",
       "hobby": [
         "エレキギター",
         "electric guitar"
-      ]
+      ],
+      "haircolor": "茶",
+      "speech": "元気な短文"
     }
   },
   {
@@ -4814,19 +4165,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "秋山澪",
     "series": "けいおん！",
     "kind": "anime",
-    "aliases": "mio",
+    "aliases": "Mio Akiyama",
     "source": "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara.html",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "黒いロングストレート",
-        "long straight black hair"
-      ],
+      "world": "現代日本",
+      "hair": "ロングストレート",
       "eyecolor": [
         "灰",
         "gray eyes"
@@ -4845,18 +4190,14 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "power": "能力なし",
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ],
-      "combatstyle": [
-        "戦闘はしない",
-        ""
-      ],
+      "race": "人間",
+      "combatstyle": "戦闘はしない",
       "hobby": [
         "ベースギター",
         "bass guitar"
-      ]
+      ],
+      "haircolor": "黒",
+      "speech": "丁寧で控えめ"
     }
   },
   {
@@ -4864,19 +4205,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "田井中律",
     "series": "けいおん！",
     "kind": "anime",
-    "aliases": "ritsu",
+    "aliases": "Ritsu Tainaka",
     "source": "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara.html",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "茶色の短髪と上げ前髪",
-        "short brown hair, swept bangs"
-      ],
+      "world": "現代日本",
+      "hair": "ショート",
       "eyecolor": [
         "金茶",
         "amber eyes"
@@ -4895,22 +4230,18 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "power": "能力なし",
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "黄色いカチューシャ",
         "yellow headband"
       ],
-      "combatstyle": [
-        "戦闘はしない",
-        ""
-      ],
+      "combatstyle": "戦闘はしない",
       "hobby": [
         "ドラム",
         "drum kit"
-      ]
+      ],
+      "haircolor": "茶",
+      "speech": "元気な短文"
     }
   },
   {
@@ -4918,19 +4249,13 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "中野梓",
     "series": "けいおん！",
     "kind": "anime",
-    "aliases": "azusa",
+    "aliases": "Azusa Nakano",
     "source": "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara.html",
     "age": "高校生相当（16〜18歳）",
     "gender": "女性",
     "fields": {
-      "world": [
-        "現代日本",
-        "modern Japan"
-      ],
-      "hair": [
-        "黒い長いツインテール",
-        "long black twintails"
-      ],
+      "world": "現代日本",
+      "hair": "ツインテール",
       "eyecolor": [
         "茶",
         "brown eyes"
@@ -4949,18 +4274,14 @@ window.CHARACTER_LAB_REFERENCES=[
       ],
       "power": "能力なし",
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ],
-      "combatstyle": [
-        "戦闘はしない",
-        ""
-      ],
+      "race": "人間",
+      "combatstyle": "戦闘はしない",
       "hobby": [
         "エレキギター",
         "electric guitar"
-      ]
+      ],
+      "haircolor": "黒",
+      "speech": "親しげな敬語"
     }
   },
   {
@@ -4968,19 +4289,16 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "ロイド・フォージャー",
     "series": "SPY×FAMILY",
     "kind": "anime",
-    "aliases": "loid",
+    "aliases": "Loid Forger",
     "source": "https://spy-family.net/",
     "age": "成人・年齢不詳",
     "gender": "男性",
     "fields": {
       "world": [
-        "現代日本",
-        "modern urban world"
+        "架空の冷戦期欧州都市",
+        "fictional cold war era European city"
       ],
-      "hair": [
-        "金色の短髪",
-        "short blonde hair"
-      ],
+      "hair": "ショート",
       "eyecolor": [
         "青",
         "blue eyes"
@@ -5002,10 +4320,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "disguise, intelligence gathering"
       ],
       "weapon": "武器なし",
-      "race": [
-        "人間",
-        "human"
-      ]
+      "race": "人間",
+      "haircolor": "金",
+      "speech": "落ち着いた説明口調",
+      "combatstyle": "日常活用中心"
     }
   },
   {
@@ -5013,19 +4331,16 @@ window.CHARACTER_LAB_REFERENCES=[
     "name": "ヨル・フォージャー",
     "series": "SPY×FAMILY",
     "kind": "anime",
-    "aliases": "yor",
+    "aliases": "Yor Forger",
     "source": "https://spy-family.net/",
     "age": "成人・年齢不詳",
     "gender": "女性",
     "fields": {
       "world": [
-        "現代日本",
-        "modern urban world"
+        "架空の冷戦期欧州都市",
+        "fictional cold war era European city"
       ],
-      "hair": [
-        "黒いロングまとめ髪",
-        "long tied black hair"
-      ],
+      "hair": "低い位置の編み込み",
       "eyecolor": [
         "赤",
         "red eyes"
@@ -5050,14 +4365,13 @@ window.CHARACTER_LAB_REFERENCES=[
         "金色の双短剣",
         "golden dual daggers"
       ],
-      "race": [
-        "人間",
-        "human"
-      ],
+      "race": "人間",
       "accessory": [
         "金の髪飾り",
         "gold hair ornament"
-      ]
+      ],
+      "haircolor": "黒",
+      "speech": "柔らかいお姉さん口調"
     }
   }
 ];
