@@ -1,4 +1,4 @@
-/* CHARACTER LAB Reference catalog v1. Field mappings are editorial adaptations, not official verbatim profiles. Age groups are design presets. */
+/* CHARACTER LAB reference catalog v1. Editorial adaptations, not official verbatim profiles. Age groups are design presets. */
 window.CHARACTER_LAB_REFERENCES=[
   {
     "id": "clorinde",
@@ -34,8 +34,14 @@ window.CHARACTER_LAB_REFERENCES=[
         "feathered tricorn hat, gloves"
       ],
       "personality": "クールで合理的",
-      "subpersonality": "努力家",
-      "speech": "淡々とした敬語",
+      "subpersonality": [
+        "努力家",
+        "hardworking"
+      ],
+      "speech": [
+        "淡々とした敬語",
+        "calm polite speech"
+      ],
       "role": [
         "決闘代理人",
         "champion duelist"
@@ -93,7 +99,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "spiderweb motif"
       ],
       "personality": "クールで合理的",
-      "speech": "柔らかいお姉さん口調",
+      "speech": [
+        "柔らかいお姉さん口調",
+        "gentle mature speech"
+      ],
       "world": "宇宙開拓",
       "role": [
         "星核ハンター",
@@ -145,7 +154,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "maid headband"
       ],
       "personality": "気だるげで毒舌",
-      "speech": "クールなタメ口",
+      "speech": [
+        "クールなタメ口",
+        "cool informal speech"
+      ],
       "world": "異種族都市",
       "role": [
         "家政サービスのメイド・学生",
@@ -194,7 +206,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "red cord ornament"
       ],
       "personality": "真面目で責任感が強い",
-      "speech": "淡々とした敬語",
+      "speech": [
+        "淡々とした敬語",
+        "calm polite speech"
+      ],
       "role": "部隊長",
       "world": "異種族都市",
       "weapon": "刀（日本刀）",
@@ -240,7 +255,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "blue scarf"
       ],
       "personality": "無口で無表情",
-      "speech": "クールなタメ口",
+      "speech": [
+        "クールなタメ口",
+        "cool informal speech"
+      ],
       "world": "異能力学園",
       "role": [
         "対策委員会の生徒",
@@ -289,9 +307,18 @@ window.CHARACTER_LAB_REFERENCES=[
         "red gemstone earrings"
       ],
       "personality": "無口で無表情",
-      "subpersonality": "知識欲が強い",
-      "speech": "クールなタメ口",
-      "hobby": "古書集め",
+      "subpersonality": [
+        "知識欲が強い",
+        "curious and eager to learn"
+      ],
+      "speech": [
+        "クールなタメ口",
+        "cool informal speech"
+      ],
+      "hobby": [
+        "古書集め",
+        "collecting old books"
+      ],
       "world": "王道ファンタジー",
       "role": [
         "旅する魔法使い",
@@ -302,7 +329,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "多彩な魔法",
         "fantasy spellcasting, luminous magic circles"
       ],
-      "combatstyle": "精密な操作"
+      "combatstyle": [
+        "精密な操作",
+        "precise controlled use of abilities"
+      ]
     }
   },
   {
@@ -332,8 +362,14 @@ window.CHARACTER_LAB_REFERENCES=[
         "butterfly hair ornament"
       ],
       "personality": "真面目で責任感が強い",
-      "subpersonality": "面倒見がいい",
-      "speech": "淡々とした敬語",
+      "subpersonality": [
+        "面倒見がいい",
+        "caring and responsible"
+      ],
+      "speech": [
+        "淡々とした敬語",
+        "calm polite speech"
+      ],
       "world": "王道ファンタジー",
       "role": [
         "魔法使いの弟子",
@@ -344,7 +380,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "精密な攻撃魔法",
         "precise fantasy magic, luminous magic projectiles"
       ],
-      "combatstyle": "精密な操作"
+      "combatstyle": [
+        "精密な操作",
+        "precise controlled use of abilities"
+      ]
     }
   },
   {
@@ -369,7 +408,10 @@ window.CHARACTER_LAB_REFERENCES=[
         "white cape with gold trim, blue hero tunic, dark trousers, boots"
       ],
       "personality": "明るく社交的",
-      "subpersonality": "お人好し",
+      "subpersonality": [
+        "お人好し",
+        "kindhearted"
+      ],
       "speech": [
         "親しみやすい青年口調",
         "friendly youthful speech"
